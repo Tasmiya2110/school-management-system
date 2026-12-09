@@ -111,3 +111,10 @@ Open **http://localhost:3000** in your browser.
 | Variable       | Description                        |
 | -------------- | ---------------------------------- |
 | `DATABASE_URL` | PostgreSQL connection string       |
+
+<img width="1919" height="1040" alt="student_db1" src="https://github.com/user-attachments/assets/d1704c63-f91f-48c2-838b-0cc54dbba063" />
+<img width="1920" height="1039" alt="student_db2" src="https://github.com/user-attachments/assets/aa124ace-580e-4a44-89a9-638a69e8393d" />
+<img width="1915" height="1037" alt="student_db3" src="https://github.com/user-attachments/assets/b4bbe0d3-5755-41c9-910d-1627c4b1f6df" />
+<img width="1918" height="1037" alt="student_db4" src="https://github.com/user-attachments/assets/6f4b8e89-83c1-4840-bf53-85b123bebec3" />
+<img width="1915" height="1044" alt="student_db5" src="https://github.com/user-attachments/assets/1f8463a6-71c3-4620-9d9c-479df6cd52aa" />
+<img width="1920" height="1044" alt="student_db6" src="https://github.com/user-attachments/assets/24a4a7fd-c33d-471b-9a24-f1bbacb605d5" />
